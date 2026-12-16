@@ -1,6 +1,6 @@
 # Stephen Quinlan
 
-Software engineer with 27 years of experience in embedded systems, application development, industrial automation and automotive HMI.
+Software engineer with more than 25 years of experience in embedded systems, application development, industrial automation and automotive HMI.
 
 I write software for machines. I've also spent a good part of my career building the applications people use to operate them, the frameworks used to test them and the tools other engineers use to develop them.
 
