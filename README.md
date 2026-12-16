@@ -49,4 +49,4 @@ Today I work independently through QPrime Systems and TenneCNC LLC, developing s
 
 Based near Chattanooga, Tennessee. Open to remote work.
 
-[LinkedIn](https://www.linkedin.com/in/quinlanstephen/) · [squinlan@gmail.com](mailto:squinlan@gmail.com)
+[Résumé (PDF)](https://qprime.github.io/Stephen-Quinlan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/quinlanstephen/) · [squinlan@gmail.com](mailto:squinlan@gmail.com)
